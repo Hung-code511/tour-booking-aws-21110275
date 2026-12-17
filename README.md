@@ -19,7 +19,7 @@ flowchart TB
         RDS[("Amazon RDS - MySQL<br/>(users, tours, bookings, reviews)")]
         Lambda["AWS Lambda<br/>(RecommendToursFunction - LabRole)"]
         DDB[("Amazon DynamoDB<br/>(TourMetadata)")]
-        CW["Amazon CloudWatch<br/>(Logs & Monitoring - Tuần 3)"]
+        CW["Amazon CloudWatch<br/>(Logs & Monitoring)"]
     end
     User -->|HTTP/HTTPS| EB
     User -->|Load ảnh tour| S3
